@@ -1,3 +1,3 @@
 Welcome to the irdemo wiki!
 this is ir demo.
-红外码库
+免费红外码库
